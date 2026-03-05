@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #F8C300;
+  --color-dark: #1F1A17;
+  --color-light: #F8F9FA;
+  --color-background: #FFFFFF;
+
+  --font-lexend: var(--font-lexend), sans-serif;
+  --font-montserrat: var(--font-montserrat), sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-dark);
+    font-family: var(--font-montserrat);
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-lexend);
+    color: var(--color-dark);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
